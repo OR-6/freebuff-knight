@@ -1,0 +1,4 @@
+/freebuff-knight
+.freebuff/
+__pycache__/
+*.pyc
